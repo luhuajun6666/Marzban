@@ -10,6 +10,10 @@ SQLIALCHEMY_MAX_OVERFLOW = config("SQLIALCHEMY_MAX_OVERFLOW", cast=int, default=
 
 UVICORN_HOST = config("UVICORN_HOST", default="0.0.0.0")
 UVICORN_PORT = config("UVICORN_PORT", cast=int, default=8000)
+# Bind address for the plain-HTTP (no SSL) case; unset keeps Marzban's
+# localhost-only default, deployments behind a TLS-terminating proxy such as
+# Prisma Compute set it to 0.0.0.0.
+UVICORN_BIND_HOST = config("UVICORN_BIND_HOST", default=None)
 UVICORN_UDS = config("UVICORN_UDS", default=None)
 UVICORN_SSL_CERTFILE = config("UVICORN_SSL_CERTFILE", default=None)
 UVICORN_SSL_KEYFILE = config("UVICORN_SSL_KEYFILE", default=None)

@@ -27,6 +27,7 @@ pyTelegramBotAPI==4.9.0
 pydantic==2.10.4
 python-dateutil==2.8.2
 python-decouple==3.6
+pg8000
 python-dotenv==0.21.1
 python-multipart==0.0.7
 qrcode==7.4.2
